@@ -1,0 +1,6 @@
+{
+  "name": "Ñande Pasantía",
+  "description": "Aplicación web modular para organizar horarios de pasantía, registrar el desarrollo diario de actividades y visualizar avances en un calendario interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
