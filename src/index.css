@@ -662,3 +662,26 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+.intro-splash-bg {
+  background: linear-gradient(180deg, #4b61f2 0%, #8631a8 52%, #e91b64 100%);
+}
+
+.nande-logo-main {
+  position: absolute;
+  width: 135.87%;
+  height: 283.33%;
+  max-width: none;
+  left: -18.48%;
+  top: -95.68%;
+}
+
+.nande-logo-light {
+  position: absolute;
+  width: 106.79%;
+  height: 175.93%;
+  max-width: none;
+  left: 0%;
+  top: -75.93%;
+}
+
