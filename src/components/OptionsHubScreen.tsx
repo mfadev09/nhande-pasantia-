@@ -19,6 +19,7 @@ import type { AccentTheme, AppScreen, InternshipUser } from '../types/internship
 import { computeAchievements } from '../utils/achievements';
 import { calculateProjection } from '../utils/dateUtils';
 import { ACCENT_THEME_OPTIONS } from '../utils/theme';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface OptionsHubScreenProps {
   user: InternshipUser;
@@ -213,6 +214,8 @@ export const OptionsHubScreen: React.FC<OptionsHubScreenProps> = ({
               <span>Ajustes de Pasantía</span>
               <SlidersHorizontal className="w-[18px] h-[18px] stroke-[1.6] text-zinc-800 dark:text-zinc-200 shrink-0" />
             </button>
+
+            <PWAInstallButton variant="menu" />
 
             <div>
               <button
