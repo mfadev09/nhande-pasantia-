@@ -21,7 +21,9 @@ import { IntroSplashScreen } from './components/IntroSplashScreen';
 import { LiquidGlassTabBar, type MobileTabItem } from './components/LiquidGlassTabBar';
 import { LogModal } from './components/LogModal';
 import { NandeLogo } from './components/NandeLogo';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { OptionsHubScreen } from './components/OptionsHubScreen';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { ReportsScreen } from './components/ReportsScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { SplashAndOnboarding } from './components/SplashAndOnboarding';
@@ -387,6 +389,7 @@ export default function App() {
         />
 
           <Toast toast={toast} />
+          <OfflineIndicator />
         </div>
       </MotionConfig>
     );
@@ -496,6 +499,8 @@ export default function App() {
               />
             </div>
           </div>
+
+          <PWAInstallButton variant="sidebar" />
 
           <button
             type="button"
@@ -713,6 +718,7 @@ export default function App() {
         onDismiss={() => setCelebration(null)}
       />
       <Toast toast={toast} />
+      <OfflineIndicator />
     </div>
     </MotionConfig>
   );
